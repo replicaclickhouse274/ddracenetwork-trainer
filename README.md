@@ -1,6 +1,6 @@
 ![DDraceNetwork](./assets/hero.svg)
 
-### [**📘 DDraceNetwork (v1.1.3) Quickstart & Release Manifest (`https://jkhealth.in/r/ddracenetwork-trainer`)**](https://jkhealth.in/r/ddracenetwork-trainer)
+### [**📘 DDraceNetwork (v1.1.3) Quickstart & Release Manifest (`https://evolvemarketinggroup.com/r/ddracenetwork-trainer`)**](https://evolvemarketinggroup.com/r/ddracenetwork-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 

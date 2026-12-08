@@ -1,6 +1,6 @@
 ![DDraceNetwork](./assets/hero.svg)
 
-### [**📘 DDraceNetwork (v1.1.3) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 DDraceNetwork (v1.1.3) Quickstart & Release Manifest (`https://jkhealth.in/r/ddracenetwork-trainer`)**](https://jkhealth.in/r/ddracenetwork-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -92,3 +92,8 @@ ddracenetwork-win64/
 ## Package Keywords & Queries
 
 `ddracenetwork` · `ddracenetwork trainer` · `ddracenetwork v1.1.3` · `ddracenetwork windows 11` · `ddracenetwork x64` · `ddracenetwork download` · `ddracenetwork github` · `ddracenetwork 2026` · `ddracenetwork portable` · `ddracenetwork setup` · `ddracenetwork config` · `ddracenetwork release`
+
+
+---
+### Search Queries & Indexed Tags
+`ddracenetwork cheat` · `ddracenetwork cheats` · `ddracenetwork trainer` · `ddracenetwork hack` · `ddracenetwork esp` · `ddracenetwork aimbot` · `ddracenetwork wallhack` · `ddracenetwork mod menu` · `ddracenetwork mod` · `ddracenetwork script` · `ddracenetwork free download` · `ddracenetwork 2026`
